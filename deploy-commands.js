@@ -32,26 +32,11 @@ const commands = [
       },
     ],
   },
-  {
-    name: 'skip',
-    description: 'Salta a la siguiente cancion',
-  },
-  {
-    name: 'stop',
-    description: 'Para la musica y limpia la cola',
-  },
-  {
-    name: 'queue',
-    description: 'Muestra la cola de reproduccion',
-  },
-  {
-    name: 'pause',
-    description: 'Pausa la reproduccion',
-  },
-  {
-    name: 'resume',
-    description: 'Reanuda la reproduccion',
-  },
+  { name: 'skip', description: 'Salta a la siguiente cancion' },
+  { name: 'stop', description: 'Para la musica y limpia la cola' },
+  { name: 'queue', description: 'Muestra la cola de reproduccion' },
+  { name: 'pause', description: 'Pausa la reproduccion' },
+  { name: 'resume', description: 'Reanuda la reproduccion' },
   {
     name: 'volume',
     description: 'Ajusta el volumen',
@@ -66,18 +51,9 @@ const commands = [
       },
     ],
   },
-  {
-    name: 'loop',
-    description: 'Activa o desactiva el loop de la cola',
-  },
-  {
-    name: 'nowplaying',
-    description: 'Muestra la cancion que se esta reproduciendo',
-  },
-  {
-    name: 'serverinfo',
-    description: 'Muestra informacion detallada del servidor',
-  },
+  { name: 'loop', description: 'Activa o desactiva el loop de la cola' },
+  { name: 'nowplaying', description: 'Muestra la cancion que se esta reproduciendo' },
+  { name: 'serverinfo', description: 'Muestra informacion detallada del servidor' },
   {
     name: 'avatar',
     description: 'Muestra el avatar de un usuario',
@@ -92,7 +68,7 @@ const commands = [
   },
   {
     name: 'avatar-history',
-    description: 'Muestra el historial de avatares de un usuario (requiere registros previos)',
+    description: 'Muestra el historial de avatares de un usuario',
     options: [
       {
         name: 'usuario',
@@ -104,26 +80,23 @@ const commands = [
   },
   {
     name: 'steal-emoji',
-    description: 'Roba un emoji o sticker de otro servidor y lo agrega a este',
+    description: 'Roba un emoji de otro servidor y lo agrega a este',
     options: [
       {
         name: 'emoji',
-        description: 'Pega el emoji que quieres robar (puede ser de otro servidor)',
+        description: 'Emoji a robar',
         type: 3,
         required: true,
       },
       {
         name: 'nombre',
-        description: 'Nombre para el emoji (opcional)',
+        description: 'Nombre opcional para el emoji',
         type: 3,
         required: false,
       },
     ],
   },
-  {
-    name: 'emojis',
-    description: 'Lista todos los emojis del servidor',
-  },
+  { name: 'emojis', description: 'Lista todos los emojis del servidor' },
   {
     name: 'userinfo',
     description: 'Muestra informacion de un usuario',
@@ -154,20 +127,14 @@ const commands = [
     options: [
       {
         name: 'usuario',
-        description: 'Usuario del que ver el banner (si no se pone, muestra el del servidor)',
+        description: 'Usuario del que ver el banner',
         type: 6,
         required: false,
       },
     ],
   },
-  {
-    name: 'botinfo',
-    description: 'Muestra informacion y estadisticas del bot',
-  },
-  {
-    name: 'ping',
-    description: 'Muestra la latencia del bot',
-  },
+  { name: 'botinfo', description: 'Muestra informacion y estadisticas del bot' },
+  { name: 'ping', description: 'Muestra la latencia del bot' },
   {
     name: 'poll',
     description: 'Crea una encuesta',
@@ -180,28 +147,16 @@ const commands = [
       },
       {
         name: 'opciones',
-        description: 'Opciones separadas por | (ej: Opcion1 | Opcion2 | Opcion3)',
+        description: 'Opciones separadas por |',
         type: 3,
         required: false,
       },
     ],
   },
-  {
-    name: 'membercount',
-    description: 'Muestra el conteo de miembros del servidor',
-  },
-  {
-    name: 'boosters',
-    description: 'Lista los boosters del servidor',
-  },
-  {
-    name: 'invites',
-    description: 'Muestra las invitaciones del servidor',
-  },
-  {
-    name: 'channelinfo',
-    description: 'Muestra informacion del canal actual',
-  },
+  { name: 'membercount', description: 'Muestra el conteo de miembros del servidor' },
+  { name: 'boosters', description: 'Lista los boosters del servidor' },
+  { name: 'invites', description: 'Muestra las invitaciones del servidor' },
+  { name: 'channelinfo', description: 'Muestra informacion del canal actual' },
   {
     name: 'whois',
     description: 'Muestra todos los datos disponibles de un usuario',
@@ -211,10 +166,6 @@ const commands = [
         description: 'Usuario del que ver los datos',
         type: 6,
         required: true,
-      },
-    ],
-  },{ name: 'alex', value: 'alex' },
-        ],
       },
     ],
   },
@@ -230,31 +181,31 @@ const commands = [
       },
       {
         name: 'idioma',
-        description: 'Idioma destino (ej: es, en, fr, pt, de, ja)',
+        description: 'Idioma destino',
         type: 3,
         required: false,
       },
     ],
   },
   {
-    name: "lyrics",
-    description: "Muestra la letra de la cancion actual o de una cancion especifica",
+    name: 'lyrics',
+    description: 'Muestra la letra de la cancion actual o una especifica',
     options: [
       {
-        name: "cancion",
-        description: "Nombre de la cancion (opcional)",
+        name: 'cancion',
+        description: 'Nombre de la cancion',
         type: 3,
         required: false,
       },
     ],
   },
   {
-    name: "google",
-    description: "Busca en Google",
+    name: 'google',
+    description: 'Busca en Google',
     options: [
       {
-        name: "busqueda",
-        description: "Lo que quieres buscar",
+        name: 'busqueda',
+        description: 'Lo que quieres buscar',
         type: 3,
         required: true,
       },
@@ -262,11 +213,11 @@ const commands = [
   },
   {
     name: 'purge',
-    description: 'Borra una cantidad de mensajes del canal',
+    description: 'Borra mensajes del canal',
     options: [
       {
         name: 'cantidad',
-        description: 'Cantidad de mensajes a borrar (1-100)',
+        description: 'Cantidad de mensajes a borrar',
         type: 4,
         required: true,
         min_value: 1,
